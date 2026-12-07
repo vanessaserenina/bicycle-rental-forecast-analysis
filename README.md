@@ -1,6 +1,16 @@
 # Bicycle Rental Demand Forecast
 
-This project analyses daily bicycle rentals and forecasts demand for the 50 days after the last recorded observation. The forecast supports planning for bicycle availability, maintenance, and promotions.
+**Forecast the next 50 days of bicycle rental demand to plan availability and maintenance.**
+
+[Run the notebook](#run-the-notebook) · [Data and validation](#data-and-workflow) · [Forecast results](#results)
+
+## Workflow
+
+The notebook checks 730 daily records, compares moving-average and autoregressive models with expanding-window validation, and evaluates them on a held-out 50-day period. It then refits the selected model on all observations and generates a new 50-day forecast with prediction intervals.
+
+## Example walkthrough
+
+Use the forecast to find when predicted rentals first pass **5,000 per day**. The notebook forecast crosses that level on **19 January 2020**, following a quieter first week of January. Inspect the 95% prediction interval before using the point forecast to plan capacity.
 
 ## Project files
 
